@@ -1,0 +1,12 @@
+$ flex control.l
+$ bison -d control.y
+$ gcc lex.yy.c control.tab.c -o control -lfl
+$ ./control
+Enter a C control structure syntax:
+if (x < 5) { y = 10; }
+Valid control structure syntax.
+
+RESULT:
+Thus the program to recognize a valid control structure syntax of C language (For loop,
+while loop, if-else, if-else-if, switch-case, etc.) using FLEX and BISON was executed
+and verified successfully.
